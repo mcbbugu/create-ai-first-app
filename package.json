@@ -1,0 +1,53 @@
+{
+  "name": "create-ai-first-app",
+  "version": "1.0.0",
+  "description": "为 AI 协作优化的前端项目脚手架 - 一键生成 AI-First 架构的 Next.js 项目",
+  "bin": {
+    "create-ai-first-app": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai-first",
+    "ai",
+    "nextjs",
+    "next",
+    "template",
+    "scaffold",
+    "cli",
+    "typescript",
+    "react",
+    "boilerplate",
+    "starter"
+  ],
+  "author": "bugu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/create-ai-first-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/create-ai-first-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/create-ai-first-app#readme",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
